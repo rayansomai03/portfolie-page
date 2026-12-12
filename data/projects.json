@@ -1,0 +1,40 @@
+[
+  {
+    "title": "MysteryBox",
+    "category": "Web-App · Software Engineering",
+    "period": "HS 2025",
+    "text": "Lifehacks auf Knopfdruck statt endlosen Scrollens. Im Viererteam gebaut: Vue-3-Frontend mit TypeScript, Strapi als Backend, Login mit JWT und automatisches Deployment über GitLab CI/CD.",
+    "tools": ["Vue 3", "TypeScript", "Strapi", "JWT", "GitLab CI/CD"],
+    "image": {
+      "src": "assets/images/mysterybox/01-landing.webp",
+      "alt": "Startseite der Web-App MysteryBox mit grosser Überschrift",
+      "width": 1600,
+      "height": 781
+    }
+  },
+  {
+    "title": "Bärnway",
+    "category": "Mobilitätskonzept · Business Case Study",
+    "period": "HS 2025",
+    "text": "Eine App, die Menschen in Bern häufiger in den ÖV bringen soll. Im Fünferteam war ich für die technische Seite zuständig: Architektur, Datenmodell, API-Konzept, Proof of Concept und Figma-Prototyp.",
+    "tools": ["Figma", "Trello", "REST-API-Konzept", "Jupyter Notebook"],
+    "image": {
+      "src": "assets/images/baernway/02-dashboard.webp",
+      "alt": "Startscreen der Bärnway-App mit dem Regler „Fahrt starten“ und der CO₂-Bilanz der letzten Fahrt",
+      "width": 403,
+      "height": 757
+    },
+    "link": {
+      "href": "https://kit-adapt-81309158.figma.site/",
+      "label": "Prototyp ansehen"
+    }
+  },
+  {
+    "title": "Cybersecurity-CTF",
+    "category": "Capture the Flag · Cybersecurity",
+    "period": "FS 2026",
+    "text": "Ein Capture-the-Flag-Wettbewerb über das ganze Semester, darunter Challenges mit begrenzter Zeit an einer eigenen Instanz des OWASP Juice Shop. Gelöst habe ich Aufgaben aus zehn Schwachstellenkategorien.",
+    "tools": ["OWASP Juice Shop", "Injection", "Broken Access Control", "Authentifizierung"],
+    "keywords": ["SQL Injection", "NoSQL Injection", "XSS", "XXE", "IDOR", "Path Traversal", "JWT", "TOTP-Bypass", "RCE-nahe Exploits", "Steganografie"]
+  }
+]

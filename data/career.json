@@ -1,0 +1,23 @@
+[
+  {
+    "role": "Handelsmittelschule",
+    "org": "ESC La Neuveville",
+    "years": "2020–2023",
+    "label": "2020",
+    "text": "Hier beginnt alles, am Ufer des Bielersees: drei Jahre Handelsmittelschule."
+  },
+  {
+    "role": "Berufsmaturität Wirtschaft",
+    "org": "BFB Biel",
+    "years": "2023–2024",
+    "label": "2023",
+    "text": "Ein Jahr am anderen Ende des Sees, mit der Berufsmaturität Wirtschaft als Abschluss."
+  },
+  {
+    "role": "Bachelor Wirtschaftsinformatik",
+    "org": "BFH Bern",
+    "years": "2024–2027",
+    "label": "Jetzt",
+    "text": "Im Bachelor lerne ich, Systeme zu verstehen, bevor sie entstehen: Requirements Engineering, BPMN, UML, Datenbanken und Software Engineering."
+  }
+]

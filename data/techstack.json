@@ -1,0 +1,8 @@
+[
+  { "name": "Python", "icon": "assets/icons/python.svg", "color": "#3776AB" },
+  { "name": "SQL", "icon": "assets/icons/sql.svg", "color": "var(--accent)" },
+  { "name": "R", "icon": "assets/icons/r.svg", "color": "#276DC3" },
+  { "name": "HTML", "icon": "assets/icons/html5.svg", "color": "#E34F26" },
+  { "name": "CSS", "icon": "assets/icons/css3.svg", "color": "#1572B6" },
+  { "name": "JavaScript", "icon": "assets/icons/javascript.svg", "color": "#F7DF1E", "backdrop": "#000000" }
+]
