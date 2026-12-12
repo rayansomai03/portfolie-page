@@ -3,8 +3,16 @@
 const MOTION_OK = '(prefers-reduced-motion: no-preference)';
 const STAGED = '(min-width: 56.01em) and (prefers-reduced-motion: no-preference)';
 
+// GSAP übernimmt ein CSS-translate beim ersten Animieren als festen Pixelwert
+// in x/y. Die Zentrierung des Portraits darum als Prozentwert setzen: so bleibt
+// es bei jeder Fenstergrösse mittig, und x verschiebt es ab der Mitte.
+function centerPortrait(stage) {
+  gsap.set(stage.querySelector('.portrait'), { xPercent: -50, x: 0 });
+}
+
 // Name fährt aus seinen Zeilenmasken hoch, das Portrait steigt sanft auf
 function playIntro(stage) {
+  centerPortrait(stage);
   gsap.timeline({ defaults: { ease: 'expo.out' } })
     .from(stage.querySelector('.portrait'), { y: 60, opacity: 0, duration: 1.6 })
     .from(stage.querySelectorAll('.hero__name .line > span'), { yPercent: 110, duration: 1.2, stagger: 0.1 }, 0.25)
@@ -32,6 +40,11 @@ function stageAbout(stage) {
   stage.classList.add('is-staged');
   const inner = stage.querySelector('.stage__inner');
   const moved = stage.querySelectorAll('.portrait, .hero__intro, .hero__focus, .about, .stage__glow--right');
+
+  // Wie beim Portrait: die Verschiebung um -10 % aus dem CSS als Prozentwert
+  // halten, damit y: -60 ab dort zählt
+  centerPortrait(stage);
+  gsap.set(stage.querySelectorAll('.hero__intro, .hero__focus'), { yPercent: -10, y: 0 });
 
   gsap.timeline({
     defaults: { ease: 'none' },
