@@ -1,4 +1,4 @@
-# ROADMAP — Beyond the Portfolio: My Interactive Developer Journey
+# ROADMAP — Beyond the Portfolio
 
 > Diese Datei beschreibt den **geplanten** Entwicklungsverlauf.
 > Der **tatsächliche** Fortschritt steht in [`PROJECT_PROGRESS.md`](./PROJECT_PROGRESS.md).
@@ -7,135 +7,124 @@
 **Modul:** Web Engineering, BFH Bern (Dozent: Syrian Hadad)
 **Gewichtung:** Einzelarbeit 60 % der Modulnote, Moodle-Prüfung 40 %
 **Entwicklungsstart:** 22. September 2026
-**Abgabe:** 11. Dezember 2026
+**Abgabe:** Freitag, 18. Dezember 2026
 
-## Abgabetermin: 11. Dezember 2026 (bestätigt)
+## Abgabetermin: 18. Dezember 2026
 
-Die Angabe „18.02.–29.05.2026" auf der Prüfungsfolie stammte aus einem früheren Semester.
-Massgeblich ist der letzte Unterrichtstermin: **11.12.2026**.
+Ursprünglich galt der letzte Unterrichtstermin, der 11.12.2026. Die Frist wurde
+auf **Freitag, 18.12.2026** verschoben (Stand 12.12.2026, Angabe von Rayan).
 
-**Das bedeutet 12 Wochen ab dem 22.09.2026 — ohne Puffer.** Die ursprünglich
-angenommene Januar-Reserve existiert nicht. Konsequenzen:
+Konsequenzen:
 
-- Zielzustand **feature-complete am 06.12.2026** (Ende Woche 11), damit die letzte
-  Woche echter Puffer für Tests, Feinschliff und Unvorhergesehenes bleibt.
-- Die **echte KI-Anbindung (Stufe 3) ist ein Stretch Goal**, kein Planbestandteil.
-  Die regelbasierte Version aus Stufe 2 ist die Abgabeversion.
-- Verzögerungen werden nicht „hinten aufgeholt" — sie führen sofort zur Streichung
-  von Erweiterungen aus der Prioritätenliste am Ende dieses Dokuments.
+- **Feature-Freeze am Mittwoch, 16.12.** Danach nur noch Fehler beheben, testen
+  und dokumentieren.
+- Die Seite muss **ab Sonntag, 13.12.** im neuen Stand auf GitHub Pages laufen,
+  nicht erst am Abgabetag. Erreichbarkeit ist ein K.-o.-Kriterium.
+- Verzögerungen werden nicht „hinten aufgeholt". Sie führen sofort zur Streichung
+  von Punkten aus der Prioritätenliste am Ende dieses Dokuments.
 
 ## Bewertungskriterien (aus der Moduleinführung)
 
-| # | Kriterium | Punkte | Wie unser Konzept das adressiert |
+| # | Kriterium | Punkte | Wie die Seite das adressiert |
 |---|---|---|---|
-| 1 | **Erreichbarkeit** auf GitHub Pages | **K.-o.** | Live-Version bereits in Woche 1, danach durchgehend erreichbar |
-| 2 | Responsivität | 15 | Mobile-First-CSS, Media Queries, Listenansicht der Landkarte, keine horizontalen Scrollbars |
-| 3 | Codequalität & Komplexität | 20 | ES-Module, Trennung HTML/CSS/JS, D3.js, GitHub-API mit Caching, dynamisches Rendering aus JSON |
-| 4 | Commit-History | 10 | Regelmässige Conventional Commits über die gesamte Projektdauer ab 22.09. |
-| 5 | Gestaltung & Funktionalität | 15 | Konsistentes Designsystem, klare Navigation, drei sinnvoll integrierte Hauptfunktionen |
+| 1 | **Erreichbarkeit** auf GitHub Pages | **K.-o.** | Neuer Stand ab 13.12. live, danach durchgehend erreichbar |
+| 2 | Responsivität | 15 | Eigene Layouts für Handy, Tablet und Desktop; getestet von 320 bis 1440 px; keine horizontale Scrollbar |
+| 3 | Codequalität & Komplexität | 20 | ES-Module, Inhalte aus JSON, GSAP ScrollTrigger (Pins, Scrub), Three.js mit eigener Physik, geplant: GitHub-API mit Cache |
+| 4 | Commit-History | 10 | Ab 12.12. täglich nachvollziehbare Commits, aufgeteilt nach Themen |
+| 5 | Gestaltung & Funktionalität | 15 | Durchgängiges Designsystem (Tokens, zwei Schriften, ein Akzent), klare Navigation, Animationen mit Ersatz bei reduzierter Bewegung |
 | | **Total** | **60** | |
 
 Für die vollen 20 Punkte bei Kriterium 3 nennt die Bewertung explizit:
 *„Komplexe API-Integrationen: Datenkombination", „Effiziente Datenverarbeitung: Caching,
 Pagination", „Komplexe Third-Party-Integrationen: z. B. D3.js für Diagramme"*.
-Genau diese drei Punkte sind der Kern unseres Konzepts.
+Three.js erfüllt den dritten Punkt. Für die ersten beiden fehlt noch eine echte
+API-Anbindung, darum ist sie für Montag eingeplant.
 
 Für die vollen 10 Punkte bei Kriterium 4 gilt: *„Gleichmässig über die gesamte
-Projektdauer verteilt"* — Commits ab heute, nicht gebündelt am Ende.
+Projektdauer verteilt"*. Zwischen Ende September und Dezember gibt es keine
+Commits; das lässt sich ehrlich nicht mehr ändern. Ab jetzt wird täglich in
+kleinen, thematischen Schritten committet. Commits werden nicht zurückdatiert.
 
-## Projektvision
+## Projektvision (Stand 12.12.2026)
 
-Drei verknüpfte Hauptfunktionen auf **einer** gemeinsamen Datenbasis:
+Eine einseitige Portfolio-Website, deren Aufbau sich an
+[moncy.dev](https://www.moncy.dev/) orientiert, aber hell gestaltet ist und
+Rayans eigenes Foto statt einer 3D-Figur zeigt:
 
-1. **Interaktive Lebensreise** — animierte Timeline des Werdegangs
-2. **Interaktive Entwickler-Landkarte** — D3.js-Netzwerk aus Kompetenzen & Projekten
-3. **Persönlicher KI-Assistent** — Chatbot, der aus den echten Portfolio-Daten antwortet
+1. **Hero und Über mich** — Portrait, Name, rollende Schwerpunkte; auf grossen
+   Bildschirmen eine gepinnte Bühne, auf der das Foto zur Seite rückt
+2. **Was ich mache** — Analysieren und KI
+3. **Werdegang** — La Neuveville, Biel, BFH Bern, mit Scroll-Linie
+4. **Meine Projekte** — Karten aus `data/projects.json`, am Desktop seitwärts
+5. **Techstack** — interaktive 3D-Kugeln (Three.js)
+6. **Kontakt**
 
-Gemeinsame Quellen: `data/profile.json`, `data/projects.json`, `data/timeline.json`.
-Ein neues Projekt wird an *einer* Stelle gepflegt und erscheint in allen drei Funktionen.
+Die frühere Vision mit drei Funktionen (Lebensreise, D3-Landkarte, KI-Assistent)
+ist überholt; siehe „Entscheidungen" in `PROJECT_PROGRESS.md`. Ein Teil davon lebt
+weiter: Der Werdegang ersetzt die Lebensreise, die Inhalte kommen weiter aus JSON.
 
 ### Inhaltliche Leitlinie: Ehrlichkeit als Stärke
 
 Der Lebenslauf zeigt Schwerpunkte in **Analyse, Konzeption und Datenbanken**
-(Requirements Engineering, BPMN/UML, R/SQL, Python, Scrum/ITIL) — nicht in Webentwicklung.
-Die drei Schulprojekte (SmartHealth, HyperWear, Fahrgemeinschafts-App) sind
-Konzept- und Analysearbeiten, keine Code-Repositories.
+(Requirements Engineering, BPMN/UML, R/SQL, Python, Scrum/ITIL), nicht in
+Webentwicklung. Dieses Portfolio ist das erste echte Webentwicklungsprojekt.
+Das ist keine Schwäche, sondern Teil der Erzählung.
 
-Eine Ausnahme ist das **Cybersecurity-Modul mit OWASP Juice Shop**: dort wurden
-Schwachstellen einer bewusst verwundbaren Webanwendung praktisch ausgenutzt
-(u. a. XSS, SQL Injection, Broken Authentication). Das ist echte, praktische
-Web-Erfahrung — aus der Angreiferperspektive statt aus der Bauperspektive — und
-passt direkt zur Unterrichtseinheit „Sicherheit und Authentifizierung" vom 13.11.
-Dieses Modul gehört prominent in Landkarte und Lebensreise.
-
-Die Landkarte unterscheidet deshalb sauber zwischen:
-
-- **Methoden- & Analysekompetenz** (Requirements Engineering, BPMN, UML, Scrum, ITIL)
-- **Technische Umsetzung** (Python, R, SQL — und ab jetzt HTML, CSS, JavaScript, Git)
-
-Dieses Portfolio ist das erste echte Webentwicklungsprojekt. Das ist keine Schwäche,
-sondern die Erzählung: Die Lebensreise endet dort, wo die Seite selbst entsteht.
-Es werden keine Projekte, Technologien oder Erfahrungen erfunden.
+Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Texte, die
+Claude entworfen hat, sind im Code als ENTWURF markiert, bis Rayan sie in
+eigenen Worten neu geschrieben hat.
 
 ## Technische Architektur
 
 | Bereich | Entscheidung | Begründung |
 |---|---|---|
 | Frontend | Vanilla HTML5/CSS3/JS mit ES-Modulen, kein Bundler | GitHub Pages ist statisch; Frameworks bringen laut Bewertung keinen Vorteil |
-| Animation | GSAP + ScrollTrigger (CDN) | Performante Scroll-Animationen |
-| Visualisierung | D3.js Force-Directed Graph (CDN) | In der Bewertung namentlich als Beispiel für 20 Punkte genannt |
-| Daten | Statische JSON-Dateien unter `data/` | Zentral pflegbar, von allen drei Funktionen genutzt |
-| GitHub-Repos | **Build-Time-Fetch** per GitHub Action → `data/github-cache.json` | Unauthentifizierte GitHub-API: nur 60 Requests/h pro IP. In einem Schul-WLAN teilen sich alle eine IP — Live-Fetch wäre bei der Bewertung leer |
-| KI-Backend | Separater Serverless-Endpunkt (z. B. Cloudflare Worker) | GitHub Pages kann keine Secrets halten; API-Keys gehören nie ins Frontend |
-| Tests | Vitest + GitHub Actions | Datenverarbeitung, Filter, Chatbot-Logik |
-| Fallback | Regelbasierte Assistenten-Logik bleibt dauerhaft aktiv | Abgabe funktioniert auch ohne echte KI-API |
+| Animation | GSAP + ScrollTrigger (CDN) | Pins und an das Scrollen gekoppelte Animationen |
+| 3D | Three.js 0.170 (CDN, Import-Map), erst bei Bedarf geladen | Techstack-Kugeln; Third-Party-Integration im Sinne von Kriterium 3 |
+| Daten | Statische JSON-Dateien unter `data/` | Neue Projekte und Technologien ohne Codeänderung |
+| GitHub-Repos (geplant) | Abruf im Browser, Cache in `localStorage` mit Ablaufzeit, statische Ersatzdatei | API-Limit 60 Anfragen/h pro IP; die Seite darf nie leer bleiben |
+| Fallbacks | Ohne GSAP, ohne WebGL oder bei reduzierter Bewegung bleibt alles lesbar | Barrierefreiheit und Robustheit |
 
 ### Risiken
 
 | Risiko | Schweregrad | Gegenmassnahme |
 |---|---|---|
-| Abgabetermin unklar (siehe oben) | **Hoch** | Abgabefähig ab 11.12.2026 planen; Termin beim Dozenten klären |
-| GitHub-API-Limit (60/h/IP) | Mittel | Build-Time-Caching statt Client-Fetch |
-| API-Keys im Frontend | **Hoch** (Sicherheit) | KI nur über externes Backend; Stufe 2 bleibt Fallback |
-| D3-Graph auf Touchscreens | Mittel | Listenansicht als Pflichtbestandteil, nicht als Option |
-| GSAP + D3 Ladezeit | Niedrig | `defer`, CDN, `prefers-reduced-motion` respektieren |
-| Zeitdruck durch Nebenjob/Studium | Mittel | Kernfunktionen zuerst, Erweiterungen strikt danach |
+| Neuer Stand nicht rechtzeitig auf Pages | **Hoch** (K.-o.) | Merge nach `main` am 13.12., nicht am Abgabetag |
+| Commit-History mit grosser Lücke | Mittel | Ab jetzt täglich committen; Lücke offen dokumentieren statt verstecken |
+| Öffentlicher Branch mit Daten Dritter (`claude/funny-fermi-855lvn`) | **Hoch** (Datenschutz) | Rayan entscheidet über das Löschen; Datei nie nach `main` |
+| GitHub-API-Limit (60/h/IP) | Mittel | Cache in `localStorage`, Ersatzdatei im Repo |
+| Safari/iOS: Masken, `svh`, WebGL | Mittel | Test auf echtem iPhone am 15.12. |
+| Zeitdruck durch Studium | Mittel | Feature-Freeze am 16.12., Prioritätenliste unten |
 
-## Wochenplan (Kernphase bis 11.12.2026)
+## Plan bis zur Abgabe (12.–18.12.2026)
 
-Die Unterrichtstermine sind eingetragen — mehrere Themen werden im Unterricht
-behandelt, kurz bevor wir sie brauchen.
-
-| Woche | Zeitraum | Ziel |
+| Tag | Wer | Ziel |
 |---|---|---|
-| **1** | 22.–27.09 | Projektstruktur, HTML-Grundgerüst, **GitHub Pages live** |
-| **2** | 28.09.–04.10 | Designsystem (Farben, Typografie, Tokens), responsive Navigation *(Unterricht 02.10.)* |
-| **3** | 05.–11.10 | Hero-Section, Über-mich, Datenbasis `profile.json` |
-| **4** | 12.–18.10 | Projektübersicht dynamisch aus `projects.json`, Filter *(Unterricht 16.10.: Web-Design & UX)* |
-| **5** | 19.–25.10 | Lebensreise: Datenmodell, Timeline-Layout, Rendering |
-| **6** | 26.10.–01.11 | Lebensreise: GSAP-Scroll-Animationen, Detailansichten, Barrierefreiheit *(Unterricht 30.10.: Architektur & APIs)* |
-| **7** | 02.–08.11 | Entwickler-Landkarte: D3-Integration, Graph aus echten Daten |
-| **8** | 09.–15.11 | Landkarte: Zoom/Pan, Filter, **Listenansicht** für Mobile *(Unterricht 13.11.: Sicherheit, asynchron)* |
-| **9** | 16.–22.11 | GitHub-API: Action, Caching, Lade-/Fehlerzustände, Verknüpfung mit Projekten |
-| **10** | 23.–29.11 | KI-Assistent: Chatoberfläche, Nachrichten, vordefinierte Fragen *(Unterricht 27.11.: APIs Hands-On)* |
-| **11** | 30.11.–06.12 | KI-Assistent: regelbasierte Antwortlogik, Integration aller drei Funktionen → **feature-complete** |
-| **12** | 07.–11.12 | Puffer: Tests, Responsive-Feinschliff, Dokumentation, **Abgabe am 11.12.** *(Unterricht 11.12.: Testautomatisierung & Abschluss)* |
+| **Sa 12.12.** | Claude mit Rayan | Neugestaltung fertig und geprüft (QA mit vier Prüfern, alle bestätigten Befunde behoben). Arbeit in thematische Commits aufteilen |
+| **So 13.12.** | Rayan | Commits pushen und nach `main` mergen → **neuer Stand live auf Pages**. „Über mich" und die KI-Karte in eigenen Worten schreiben, Projekte prüfen oder ergänzen, selbst committen |
+| **Mo 14.12.** | Rayan mit Claude | GitHub-API: öffentliche Repos abrufen, mit `data/projects.json` verbinden, Cache in `localStorage`, Lade- und Fehlerzustand |
+| **Di 15.12.** | Rayan | Test auf echten Geräten (iPhone/Safari, Android), Lighthouse, Fehler beheben |
+| **Mi 16.12.** | Rayan mit Claude | **Feature-Freeze.** Kleine automatische Tests für die Datenlogik (z. B. Cache, Rendering), Restfehler |
+| **Do 17.12.** | Rayan | Dokumentation fertig (README, PROGRESS, KI-Einsatz), Endkontrolle auf der Pages-URL |
+| **Fr 18.12.** | Rayan | **Abgabe.** Nur noch Link prüfen und einreichen, keine Änderungen mehr |
 
-## Stretch Goals (nur bei Zeitvorsprung)
-
-Diese Punkte sind **nicht** eingeplant und werden nur umgesetzt, wenn wir vor dem
-Zeitplan liegen. Keiner davon ist für die Bewertung erforderlich.
-
-- Echte KI-Anbindung (Stufe 3) über sicheres Backend
-- Erweiterte Testabdeckung, verfeinerter CI-Workflow
-- Lighthouse-Optimierung
-- Mehrsprachigkeit Deutsch/Französisch (beides Muttersprachen)
+Jeder Tag endet mit mindestens einem Commit. Einfache Teile (Texte, JSON-Einträge,
+CSS-Feinschliff) schreibt Rayan selbst; Commits mit Claude-Beteiligung tragen eine
+`Co-Authored-By`-Zeile.
 
 ## Priorisierung bei Zeitdruck
 
-1. **Öffentlich erreichbare Seite** — K.-o.-Kriterium, hat immer Vorrang
-2. Responsivität und saubere Codestruktur — 35 der 60 Punkte
-3. Grundfunktionen der drei Hauptfeatures
-4. Erweiterungen, Animationsdetails, echte KI-API — zuerst streichbar
+1. **Öffentlich erreichbare Seite im neuen Stand** — K.-o.-Kriterium, hat immer Vorrang
+2. Eigene Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben
+3. Responsivität und saubere Codestruktur — 35 der 60 Punkte
+4. GitHub-API mit Cache — der fehlende Baustein für Kriterium 3
+5. Tests und Lighthouse-Optimierung — zuerst streichbar
 
-Die regelbasierte Assistenten-Version bleibt in jedem Szenario funktionsfähig.
+## Gestrichen
+
+- **D3-Entwickler-Landkarte** — ersetzt durch die Three.js-Techstack-Kugeln
+- **KI-Assistent (Chatbot)** — in der verbleibenden Zeit nicht seriös umsetzbar;
+  KI kommt inhaltlich in „Was ich mache" vor
+- **Mehrsprachigkeit Deutsch/Französisch** — nach der Abgabe denkbar
+
+Die Streichung von Landkarte und KI-Assistent bestätigt Rayan noch.
