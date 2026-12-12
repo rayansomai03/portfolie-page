@@ -45,7 +45,11 @@
 
 /* Kein scroll-behavior: smooth. Es verträgt sich nicht mit ScrollTrigger,
    das weiche Scrollen der Anker macht js/main.js. */
+/* Grundgrösse wächst ab ca. 1100 px Breite mit: 16 px bis Tablet, ca. 18 px
+   bei 1440 px, ca. 20 px bei 1920 px, höchstens 22,4 px. Weil fast alle Masse
+   in rem stehen, wachsen Schrift und Abstände gemeinsam. */
 html {
+  font-size: clamp(1rem, 0.65rem + 0.52vw, 1.4rem);
   scroll-padding-top: var(--header-h);
 }
 

@@ -35,6 +35,13 @@
 }
 
 .hero {
+  /* Masse, an denen sich Foto und Texte gemeinsam ausrichten */
+  --portrait-w: min(46vw, 76svh, 46rem);
+  --name-size: clamp(2.6rem, 4.4vw, 4.4rem);
+  --word-size: clamp(2.8rem, 5.2vw, 4.8rem);
+  /* Abstand zwischen Text und Fotorand */
+  --hero-gap: 3rem;
+
   position: relative;
   z-index: var(--z-content);
   height: 100svh;
@@ -46,7 +53,7 @@
   position: absolute;
   bottom: 0;
   left: 50%;
-  width: min(46vw, 76svh, 46rem);
+  width: var(--portrait-w);
   margin: 0;
   /* translate statt transform, damit GSAP transform frei verwenden kann */
   translate: -50% 0;
@@ -72,13 +79,22 @@
   z-index: 2;
 }
 
+/* Name und Schwerpunkt stehen links und rechts im gleichen Abstand zum Foto.
+   Wird es eng, hält der Seitenrand sie im Bild: der Name ist ca. 3,75 Zeichen-
+   höhen breit, das längste Wort („Systeme") ca. 5. */
 .hero__intro {
-  left: calc(var(--gutter) + 1rem);
+  right: min(
+    calc(50% + var(--portrait-w) / 2 + var(--hero-gap)),
+    calc(100% - var(--gutter) - 1rem - var(--name-size) * 3.75)
+  );
   translate: 0 -10%;
 }
 
 .hero__focus {
-  right: var(--gutter);
+  left: min(
+    calc(50% + var(--portrait-w) / 2 + var(--hero-gap)),
+    calc(100% - var(--gutter) - var(--word-size) * 5)
+  );
   translate: 0 -10%;
 }
 
@@ -93,7 +109,7 @@
 
 .hero__name {
   margin-top: 0.4rem;
-  font-size: clamp(2.6rem, 4.4vw, 4.4rem);
+  font-size: var(--name-size);
   font-weight: 500;
   line-height: 0.95;
   letter-spacing: 0.02em;
@@ -117,7 +133,7 @@
   margin-top: 0.4rem;
   overflow: hidden;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 5.2vw, 4.8rem);
+  font-size: var(--word-size);
   font-weight: 600;
   line-height: 1;
   text-transform: uppercase;
