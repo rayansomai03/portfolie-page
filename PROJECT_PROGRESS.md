@@ -11,7 +11,8 @@
 **12.12.2026 — Neugestaltung im Aufbau von moncy.dev**
 - Helles Design: Hintergrund Fast-Weiss, Akzent Kobaltblau (vom Blau der
   Hemdknöpfe im Portrait abgeleitet), Schriften Clash Display und Geist
-- Hero mit Rayans Portrait (WebP, 720 und 1200 px) statt einer 3D-Figur, ohne
+- Hero mit Rayans Portrait (WebP, 720 und 1200 px, Hintergrund über den Haaren
+  verlängert, damit die Ausblendung oben die Haare nicht aufhellt) statt einer 3D-Figur, ohne
   Mausverfolgung; rollende Schwerpunkte „Systeme, Daten, KI"
 - Bühne Hero → „Über mich": auf grossen Bildschirmen gepinnt, das Foto rückt zur Seite
 - „Was ich mache" mit den Karten Analysieren und KI

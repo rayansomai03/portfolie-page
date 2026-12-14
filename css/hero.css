@@ -35,8 +35,9 @@
 }
 
 .hero {
-  /* Masse, an denen sich Foto und Texte gemeinsam ausrichten */
-  --portrait-w: min(46vw, 76svh, 46rem);
+  /* Masse, an denen sich Foto und Texte gemeinsam ausrichten.
+     Das Foto wächst bewusst nicht mit der Grundschrift: höchstens 736 px */
+  --portrait-w: min(46vw, 76svh, 736px);
   --name-size: clamp(2.6rem, 4.4vw, 4.4rem);
   --word-size: clamp(2.8rem, 5.2vw, 4.8rem);
   /* Abstand zwischen Text und Fotorand */
@@ -48,7 +49,10 @@
   min-height: 36rem;
 }
 
-/* Portrait: unten mittig, die Ränder laufen in den Hintergrund aus */
+/* Portrait: unten mittig, die Ränder laufen in den Hintergrund aus.
+   Das Bild hat über den Haaren 200 px verlängerten Hintergrund (9 % der Höhe):
+   Die Ausblendung oben (0–10 %) liegt dort statt auf den Haaren, und die
+   Ausblendung unten beginnt bei 72,7 %, an derselben Stelle wie im Originalbild. */
 .portrait {
   position: absolute;
   bottom: 0;
@@ -59,11 +63,11 @@
   translate: -50% 0;
   /* Zwei Masken übereinander: oben/unten und links/rechts ausblenden */
   -webkit-mask-image:
-    linear-gradient(to bottom, transparent 0%, #000 10%, #000 70%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 10%, #000 72.7%, transparent 100%),
     linear-gradient(to right, transparent 0%, #000 16%, #000 84%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image:
-    linear-gradient(to bottom, transparent 0%, #000 10%, #000 70%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 10%, #000 72.7%, transparent 100%),
     linear-gradient(to right, transparent 0%, #000 16%, #000 84%, transparent 100%);
   mask-composite: intersect;
 }
@@ -240,7 +244,8 @@
   }
 
   /* Das Portrait darf nur so hoch werden, dass es unter dem Text bleibt:
-     Heldenhöhe minus ca. 22rem Text, mal 0.8 für das Format 4:5 */
+     Heldenhöhe minus ca. 22rem Text, mal 0.8 für das Format 4:5 des Fotos.
+     Der verlängerte Hintergrund oben darf unter den Text ragen, er ist ausgeblendet. */
   .portrait {
     width: min(92vw, calc((max(100svh, 40rem) - 22rem) * 0.8), 30rem);
   }
