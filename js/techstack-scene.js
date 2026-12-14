@@ -21,7 +21,7 @@ const POINTER_RADIUS = { wide: 1.1, narrow: 0.7 }; // unsichtbare Zeiger-Kugel (
 // Anteil der Bühnenbreite für den Haufen: schmal 74 %, ab 1440 px Breite 46 %
 const PILE_SHARE = { atWidth: [375, 1440], share: [0.74, 0.46] };
 const PACKING = 0.8; // wie dicht der Haufen von vorne wirkt (Kugeln überlappen in der Tiefe)
-const TITLE_OVERLAP = 0.5; // so viel einer Titelzeile verdecken die Kugeln
+const TITLE_OVERLAP = 0.15; // so viel einer Titelzeile verdecken die Kugeln (nur der untere Rand)
 
 const BALL_COLOR = '#ffffff';
 const FALLBACK_ACCENT = '#2f55d4';
