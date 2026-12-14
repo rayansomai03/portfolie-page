@@ -153,6 +153,42 @@
   height: 1em;
 }
 
+/* Knopf zum Anhalten der Wörter, setzt js/stage.js nur bei erlaubter Bewegung.
+   Mindestens 24 px Zielgrösse (WCAG 2.5.8), sonst so gross wie die Zeile. */
+.hero__pause {
+  display: inline-grid;
+  place-items: center;
+  width: max(24px, 1.15em);
+  height: max(24px, 1.15em);
+  /* Knöpfe erben die Schriftgrösse nicht von selbst */
+  font: inherit;
+  margin-left: 0.45em;
+  padding: 0;
+  vertical-align: 0.05em;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
+}
+
+.hero__pause:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.hero__pause:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.hero__pause svg {
+  width: 0.55em;
+  height: 0.55em;
+  fill: currentColor;
+}
+
 /* Ohne Bewegung alle drei Wörter zeigen statt nur das erste */
 @media (prefers-reduced-motion: reduce) {
   .hero__words {

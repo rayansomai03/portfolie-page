@@ -120,8 +120,9 @@ liegt vor.
 - Noch nicht geprüft: Darstellung mit eingeschalteter reduzierter Bewegung im
   echten Browser (nur per Code-Analyse geprüft) und auf echten Geräten, vor allem
   Safari auf dem iPhone.
-- Die rollenden Wörter laufen einmal durch und bleiben bei „KI" stehen. Ein
-  Endlos-Loop wie auf moncy.dev wäre ohne Pause-Knopf ein Verstoss gegen WCAG 2.2.2.
+- Die rollenden Wörter laufen auf Rayans Wunsch (12.12.) in Dauerschleife wie auf
+  moncy.dev. Damit das WCAG 2.2.2 erfüllt, hängt ein kleiner Pause-Knopf an
+  „Neugierig auf“.
 
 ## Wichtige technische Entscheidungen
 
