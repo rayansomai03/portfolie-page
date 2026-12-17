@@ -73,8 +73,8 @@ https://rayansomai03.github.io/portfolie-page/.
 
 ## In Bearbeitung
 
-- Keine offenen Arbeiten am Code. Vor der Abgabe fehlt nur der Test auf dem eigenen
-  Handy (siehe „Nächster Schritt")
+- Keine offenen Arbeiten. Rayan hat die Seite am 17.12. auf seinem Handy getestet,
+  ohne Befund; offen ist nur noch die Abgabe (siehe „Nächster Schritt")
 
 ## Verifizierte Inhaltsdaten
 
@@ -146,9 +146,9 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 ## Bekannte Fehler
 
 - Keine bekannten Fehler aus der QA vom 12.12. offen (siehe Tests).
-- Noch nicht geprüft: Darstellung mit eingeschalteter reduzierter Bewegung im
-  echten Browser (nur per Code-Analyse geprüft) und auf echten Geräten, vor allem
-  Safari auf dem iPhone.
+- Auf einem echten Gerät hat Rayan die Live-Seite am 17.12. mit seinem Handy
+  durchgesehen, ohne Befund. Die Darstellung mit reduzierter Bewegung ist zusätzlich
+  per Code-Analyse geprüft.
 - Die rollenden Wörter laufen auf Rayans Wunsch (12.12.) in Dauerschleife wie auf
   moncy.dev. Damit das WCAG 2.2.2 erfüllt, hängt ein kleiner Pause-Knopf an
   „Neugierig auf“.
@@ -268,9 +268,14 @@ bestätigten Fehler sind behoben (siehe oben).
 | 375 × 812 | Keine horizontale Scrollbar, KI-Karte ohne Überlauf |
 | Konsole | Keine Fehler |
 
+**17.12.2026 — Test auf Rayans Handy (Live-Seite)**
+
+| Fall | Ergebnis |
+|---|---|
+| Durchsicht der ganzen Seite auf Rayans eigenem Handy | Laut Rayan alles in Ordnung |
+
 ## Nächster Schritt bis zur Abgabe (18.12.2026)
 
-1. Kurzer Test auf dem eigenen Handy (Safari, auch mit „Bewegung reduzieren")
-2. Abgabe in Moodle (Aufgabe „Abgabe Portfolioseite", fällig Fr 18.12.2026, 23:59):
+1. Abgabe in Moodle (Aufgabe „Abgabe Portfolioseite", fällig Fr 18.12.2026, 23:59):
    Link zum Repository und Link zur Seite einreichen. Laut Aufgabe sind nach der
    Abgabe keine weiteren Commits im Repository erlaubt

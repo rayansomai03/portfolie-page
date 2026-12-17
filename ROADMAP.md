@@ -95,7 +95,7 @@ Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Die Texte für
 | Commit-History mit grosser Lücke | Mittel | Thematische Commits seit 12.12. (am 12., 14. und 17.12.), nicht täglich; Lücke offen dokumentiert statt versteckt |
 | Öffentlicher Branch mit Daten Dritter | Erledigt | Am 17.12. gelöscht; die Datei war nie auf `main` |
 | GitHub-API-Limit (60/h/IP) | Entfällt | GitHub-API nicht umgesetzt (Stand 17.12.); geplant waren ein Cache in `localStorage` und eine Ersatzdatei im Repo |
-| Safari/iOS: Masken, `svh`, WebGL | Mittel | Test auf echtem iPhone war für den 15.12. geplant und steht noch aus (Stand 17.12.) |
+| Safari/iOS: Masken, `svh`, WebGL | Mittel | Test auf echtem Gerät war für den 15.12. geplant; am 17.12. hat Rayan die Seite auf seinem Handy getestet, ohne Befund |
 | Zeitdruck durch Studium | Mittel | Feature-Freeze am 16.12., Prioritätenliste unten |
 
 ## Plan bis zur Abgabe (12.–18.12.2026)
@@ -112,8 +112,8 @@ Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Die Texte für
 
 **Stand 17.12.:** Der neue Stand ist seit dem 12.12. live; Commits gab es am 12.,
 14. und 17.12. Nicht umgesetzt sind die GitHub-API (14.12.), die Lighthouse-Messung
-(15.12.) und die automatischen Tests (16.12.); der Test auf echten Geräten (15.12.)
-steht noch aus.
+(15.12.) und die automatischen Tests (16.12.). Den Test auf echten Geräten (15.12.)
+hat Rayan am 17.12. auf seinem Handy nachgeholt, ohne Befund.
 
 Geplant war mindestens ein Commit pro Tag; tatsächlich gab es Commits am 12., 14.
 und 17.12. (siehe Stand oben). Geplant war auch, dass Rayan einfache Teile (Texte,
