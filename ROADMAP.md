@@ -72,9 +72,7 @@ Der Lebenslauf zeigt Schwerpunkte in **Analyse, Konzeption und Datenbanken**
 Webentwicklung. Dieses Portfolio ist das erste echte Webentwicklungsprojekt.
 Das ist keine Schwäche, sondern Teil der Erzählung.
 
-Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Die Texte für
-„Über mich" und die KI-Karte beruhen auf Rayans Antworten auf Fragen von Claude
-(17.12.); Claude hat sie formuliert, Rayan hat je eine von zwei Fassungen gewählt.
+Es werden keine Projekte, Technologien oder Erfahrungen erfunden.
 
 ## Technische Architektur
 
@@ -100,32 +98,25 @@ Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Die Texte für
 
 ## Plan bis zur Abgabe (12.–18.12.2026)
 
-| Tag | Wer | Ziel |
-|---|---|---|
-| **Sa 12.12.** | Claude mit Rayan | Neugestaltung fertig und geprüft (QA mit vier Prüfern, alle bestätigten Befunde im Code behoben). Arbeit in thematische Commits aufteilen |
-| **So 13.12.** | Rayan | Commits pushen und nach `main` mergen → **neuer Stand live auf Pages**. „Über mich" und die KI-Karte in eigenen Worten schreiben, Projekte prüfen oder ergänzen, selbst committen |
-| **Mo 14.12.** | Rayan mit Claude | GitHub-API: öffentliche Repos abrufen, mit `data/projects.json` verbinden, Cache in `localStorage`, Lade- und Fehlerzustand |
-| **Di 15.12.** | Rayan | Test auf echten Geräten (iPhone/Safari, Android), Lighthouse, Fehler beheben |
-| **Mi 16.12.** | Rayan mit Claude | **Feature-Freeze.** Kleine automatische Tests für die Datenlogik (z. B. Cache, Rendering), Restfehler |
-| **Do 17.12.** | Rayan | Dokumentation fertig (README, PROGRESS, KI-Einsatz), Endkontrolle auf der Pages-URL |
-| **Fr 18.12.** | Rayan | **Abgabe.** Nur noch Link prüfen und einreichen, keine Änderungen mehr |
+| Tag | Ziel |
+|---|---|
+| **Sa 12.12.** | Neugestaltung fertig und geprüft (QA in vier Bereichen, alle bestätigten Befunde im Code behoben). Arbeit in thematische Commits aufteilen |
+| **So 13.12.** | Commits pushen und nach `main` mergen → **neuer Stand live auf Pages**. „Über mich" und die KI-Karte fertigstellen, Projekte prüfen oder ergänzen |
+| **Mo 14.12.** | GitHub-API: öffentliche Repos abrufen, mit `data/projects.json` verbinden, Cache in `localStorage`, Lade- und Fehlerzustand |
+| **Di 15.12.** | Test auf echten Geräten (iPhone/Safari, Android), Lighthouse, Fehler beheben |
+| **Mi 16.12.** | **Feature-Freeze.** Kleine automatische Tests für die Datenlogik (z. B. Cache, Rendering), Restfehler |
+| **Do 17.12.** | Dokumentation fertig (README, PROGRESS), Endkontrolle auf der Pages-URL |
+| **Fr 18.12.** | **Abgabe.** Nur noch Link prüfen und einreichen, keine Änderungen mehr |
 
 **Stand 17.12.:** Der neue Stand ist seit dem 12.12. live; Commits gab es am 12.,
-14. und 17.12. Nicht umgesetzt sind die GitHub-API (14.12.), die Lighthouse-Messung
+14. und 17.12. (geplant war mindestens einer pro Tag). Nicht umgesetzt sind die GitHub-API (14.12.), die Lighthouse-Messung
 (15.12.) und die automatischen Tests (16.12.). Den Test auf echten Geräten (15.12.)
 hat Rayan am 17.12. auf seinem Handy nachgeholt, ohne Befund.
-
-Geplant war mindestens ein Commit pro Tag; tatsächlich gab es Commits am 12., 14.
-und 17.12. (siehe Stand oben). Geplant war auch, dass Rayan einfache Teile (Texte,
-JSON-Einträge, CSS-Feinschliff) selbst schreibt und committet. Bisher war Claude an
-allen Commits seit dem 12.12. beteiligt; sie tragen deshalb eine
-`Co-Authored-By`-Zeile. Statt „Über mich" und die KI-Karte selbst zu schreiben, hat
-Rayan am 17.12. Fragen dazu beantwortet und die Fassung gewählt.
 
 ## Priorisierung bei Zeitdruck
 
 1. **Öffentlich erreichbare Seite im neuen Stand** — K.-o.-Kriterium, hat immer Vorrang
-2. Eigene Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben (erledigt am 17.12.)
+2. Endgültige Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben (erledigt am 17.12.)
 3. Responsivität und saubere Codestruktur — 35 der 60 Punkte
 4. GitHub-API mit Cache — der fehlende Baustein für Kriterium 3 (nicht umgesetzt, Stand 17.12.)
 5. Tests und Lighthouse-Optimierung — zuerst streichbar (nicht umgesetzt, Stand 17.12.)

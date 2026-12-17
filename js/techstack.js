@@ -4,7 +4,7 @@
 // lädt, wird sie als sichtbare Logo-Liste gezeigt statt einer leeren Fläche.
 
 // Pfade relativ zu dieser Datei auflösen, nicht zur HTML-Seite: So funktioniert
-// das Modul auf GitHub Pages (Unterordner) genauso wie auf der Testseite in dev/.
+// das Modul auf GitHub Pages (Unterordner) genauso wie lokal.
 const ROOT_URL = new URL('../', import.meta.url);
 const DATA_URL = new URL('data/techstack.json', ROOT_URL);
 

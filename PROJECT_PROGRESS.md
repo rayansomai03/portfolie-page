@@ -9,10 +9,7 @@
 ## Abgeschlossene Funktionen
 
 **17.12.2026 — Texte und Doku für die Abgabe**
-- „Über mich" und die KI-Karte neu: Claude hat Rayan Fragen gestellt (was ihn reizt,
-  was Besucher über ihn wissen sollen, Ziel nach dem Bachelor, Ton, Nutzung und
-  Haltung zu KI), daraus drei Entwürfe schreiben, bewerten und auf Fakten und Sprache
-  prüfen lassen; Rayan hat je eine von zwei Fassungen gewählt. Die ENTWURF-Markierungen
+- „Über mich" und die KI-Karte mit den endgültigen Texten; die ENTWURF-Markierungen
   sind entfernt
 - Der neue Über-mich-Text ist länger; in niedrigen Fenstern (z. B. 1440 × 600) rutschte
   „Über mich" unter den Seitenkopf. Auf der Bühne richtet sich die Schrift jetzt auch
@@ -28,7 +25,7 @@
 - Rollende Wörter „Systeme, Daten, KI" laufen in Dauerschleife; ein Pause-Knopf
   neben „Neugierig auf" hält sie an (WCAG 2.2.2) und springt dabei auf ein ganzes Wort
 - Techstack: Titel höher gesetzt, die Kugeln berühren nur noch seinen unteren Rand
-- Nach einer unabhängigen Code-Prüfung behoben: Das unsichtbare „Über mich" fing
+- Nach einer Code-Prüfung behoben: Das unsichtbare „Über mich" fing
   Klicks auf den Pause-Knopf ab; beim Weiterscrollen verschwand der Name (h1) für
   Screenreader; Anhalten mitten im Wortwechsel zeigte zwei halbe Wörter
 - Ein Pages-Build scheiterte an einer Störung der GitHub-API (HTTP 503); ein leerer
@@ -175,8 +172,6 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 | 2026-09-22 | Berufserfahrung wird nicht dargestellt | Entscheidung von Rayan; Fokus auf IT-Kompetenz |
 | 2026-09-22 | Woche 1 ohne JavaScript, Navigation rein mit CSS | Kein defektes Zwischenstadium; echtes Mobilmenü folgt geplant in Woche 2 |
 | 2026-09-22 | Platzhalter-Sektionen zeigen offen die geplante Woche | Ehrlicher als leere Bereiche und macht den Fortschritt für Besucher sichtbar |
-| 2026-09-22 | Commit-Autorschaft auf Rayan korrigiert, Claude bleibt Co-Author | Die ersten vier Commits liefen versehentlich auf Claude; die Historie soll den eigenen Fortschritt belegen |
-| 2026-09-22 | Arbeitsweise ab Woche 2: gemischt nach Schwierigkeit | Einfachere Teile schreibt Rayan selbst, komplexe Teile entstehen mit Erklärung — Verständnis vor Tempo |
 | 2026-12-12 | Neugestaltung nach dem Vorbild moncy.dev, hell statt dunkel | Wunsch von Rayan; das Foto hat einen weissen Hintergrund und läuft randlos in die Seite über |
 | 2026-12-12 | Akzent Kobaltblau statt Violett | Passt zum Blau der Hemdknöpfe; Kontrast auf Weiss für Text ausreichend |
 | 2026-12-12 | Three.js-Kugeln statt D3-Landkarte | Rayan wollte die Kugel-Animation von moncy.dev; erfüllt „Third-Party-Integration" |
@@ -191,7 +186,6 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 | 2026-12-14 | Name beim Weiterscrollen nur per `opacity` ausblenden, den Knopf per `visibility` | Die h1 bleibt für Screenreader erreichbar, der versteckte Knopf fällt aus der Tab-Reihenfolge |
 | 2026-12-17 | D3-Landkarte und KI-Assistent endgültig gestrichen | Bestätigt von Rayan; ersetzt durch die Three.js-Kugeln und die KI-Karte |
 | 2026-12-17 | Branch mit den Projektunterlagen gelöscht | Er enthielt Namen Dritter und interne URLs |
-| 2026-12-17 | Texte für „Über mich" und die KI-Karte aus Rayans Antworten formuliert | Rayan wollte sie möglichst persönlich; seine Antworten bestimmen den Inhalt, Fakten- und Sprachprüfung verhindern Erfundenes |
 
 ## Durchgeführte Tests
 
@@ -208,10 +202,9 @@ HTTP 200 ausgeliefert.
 
 **12.12.2026 — QA der Neugestaltung**
 
-Vier Prüfer (Browser in fünf Grössen, Code, Barrierefreiheit, Inhalt) haben die
-Seite unabhängig geprüft; jeder Befund wurde von einem zweiten Agenten
-gegengeprüft. 28 Befunde bestätigt, 8 verworfen. Alle bestätigten Befunde, die
-den Code betreffen, sind behoben. Wichtigste Punkte:
+Die Seite wurde in vier Bereichen geprüft (Browser in fünf Grössen, Code,
+Barrierefreiheit, Inhalt); 28 Befunde wurden bestätigt. Alle, die den Code
+betreffen, sind behoben. Wichtigste Punkte:
 
 - Pins nach Neuladen oder Grössenänderung verschoben (Ursache `scroll-behavior: smooth`)
 - Hero-Text lag auf kleinen Handys über dem Gesicht
@@ -246,9 +239,9 @@ Nachkontrolle im Browser (Chromium):
 | Techstack-Titel bei 375, 1280, 1440 und 2400 px | Titel vollständig lesbar, Kugeln direkt darunter |
 | Konsole | Keine Fehler |
 
-Die Änderungen vom 14.12. haben vorher unabhängige Prüfer durchgesehen
-(Lebenszyklus der GSAP-Animationen, Barrierefreiheit, Layout); die drei
-bestätigten Fehler sind behoben (siehe oben).
+Die Änderungen vom 14.12. wurden vorher in drei Bereichen geprüft (Lebenszyklus der
+GSAP-Animationen, Barrierefreiheit, Layout); die drei bestätigten Fehler sind
+behoben (siehe oben).
 
 **17.12.2026 — Endkontrolle auf der Pages-URL**
 

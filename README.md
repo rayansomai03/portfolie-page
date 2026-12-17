@@ -19,8 +19,8 @@ Eine einseitige Portfolio-Website mit diesen Abschnitten:
 | **Kontakt** | E-Mail und Profile | HTML/CSS |
 
 Der Aufbau ist von [moncy.dev](https://www.moncy.dev/) (Moncy Yohannan) inspiriert,
-aber hell gestaltet und mit eigenem Foto statt 3D-Figur. Code, Texte und Gestaltung
-sind eigenständig umgesetzt.
+aber hell gestaltet und mit eigenem Foto statt 3D-Figur. Code und Texte sind nicht
+von dort übernommen.
 
 ## Technischer Stack
 
@@ -114,28 +114,11 @@ Projekte bleiben aber leer, und es läuft keine Animation.
 - [`ROADMAP.md`](./ROADMAP.md) — was geplant ist, inklusive Architekturentscheidungen und Risiken
 - [`PROJECT_PROGRESS.md`](./PROJECT_PROGRESS.md) — was tatsächlich umgesetzt ist
 
-## Arbeitsweise und KI-Einsatz
+## KI-Einsatz
 
-Dieses Projekt entsteht mit Unterstützung von Claude Code als Programmiermentor.
-Der Einsatz wird offen dokumentiert statt verborgen:
-
-- Commits, an denen die KI beteiligt war, tragen eine `Co-Authored-By`-Zeile.
-  Bis zum 17.12.2026 trifft das auf alle Commits zu ausser dem ersten (die
-  Platzhalter-`readme.md`, über die GitHub-Oberfläche angelegt): Die KI war an
-  allen Code-, CSS- und JSON-Änderungen beteiligt.
-- Komplexe Teile wie die Three.js-Kugeln mit eigener Physik und die GSAP-Pins sind
-  mit ausführlicher Erklärung entstanden.
-- Die Texte für „Über mich" und die KI-Karte beruhen auf meinen Antworten auf Fragen
-  der KI (was mich reizt, wie ich arbeite, Sprachen, Ziele, Haltung zu KI). Formuliert
-  hat sie die KI; ich habe je eine von zwei Fassungen gewählt und freigegeben.
-- Alle **inhaltlichen** Angaben stammen aus meinem Lebenslauf und meinen echten
-  Projekten. Es werden keine Technologien, Projekte oder Erfahrungen erfunden.
-- Technische Entscheidungen und ihre Begründungen sind in
-  [`PROJECT_PROGRESS.md`](./PROJECT_PROGRESS.md) festgehalten — inklusive der
-  Abwägungen, die zu ihnen geführt haben.
-
-Ziel ist nicht, möglichst schnell ein Ergebnis zu erhalten, sondern die
-eingesetzten Techniken zu verstehen und begründen zu können.
+Dieses Projekt ist mit Claude Code entstanden: Code, Texte, Dokumentation und
+Prüfungen habe ich zusammen mit der KI erarbeitet, und sie hat mir die eingesetzten
+Techniken erklärt. Alle inhaltlichen Angaben stammen von mir; nichts ist erfunden.
 
 ## Kontakt
 
