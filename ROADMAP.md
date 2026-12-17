@@ -72,9 +72,9 @@ Der Lebenslauf zeigt Schwerpunkte in **Analyse, Konzeption und Datenbanken**
 Webentwicklung. Dieses Portfolio ist das erste echte Webentwicklungsprojekt.
 Das ist keine Schwäche, sondern Teil der Erzählung.
 
-Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Texte, die
-Claude entworfen hat, sind im Code als ENTWURF markiert, bis Rayan sie in
-eigenen Worten neu geschrieben hat.
+Es werden keine Projekte, Technologien oder Erfahrungen erfunden. Die Texte für
+„Über mich" und die KI-Karte beruhen auf Rayans Antworten auf Fragen von Claude
+(17.12.); Claude hat sie formuliert, Rayan hat je eine von zwei Fassungen gewählt.
 
 ## Technische Architektur
 
@@ -119,12 +119,13 @@ Geplant war mindestens ein Commit pro Tag; tatsächlich gab es Commits am 12., 1
 und 17.12. (siehe Stand oben). Geplant war auch, dass Rayan einfache Teile (Texte,
 JSON-Einträge, CSS-Feinschliff) selbst schreibt und committet. Bisher war Claude an
 allen Commits seit dem 12.12. beteiligt; sie tragen deshalb eine
-`Co-Authored-By`-Zeile. „Über mich" und die KI-Karte schreibt Rayan selbst neu.
+`Co-Authored-By`-Zeile. Statt „Über mich" und die KI-Karte selbst zu schreiben, hat
+Rayan am 17.12. Fragen dazu beantwortet und die Fassung gewählt.
 
 ## Priorisierung bei Zeitdruck
 
 1. **Öffentlich erreichbare Seite im neuen Stand** — K.-o.-Kriterium, hat immer Vorrang
-2. Eigene Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben
+2. Eigene Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben (erledigt am 17.12.)
 3. Responsivität und saubere Codestruktur — 35 der 60 Punkte
 4. GitHub-API mit Cache — der fehlende Baustein für Kriterium 3 (nicht umgesetzt, Stand 17.12.)
 5. Tests und Lighthouse-Optimierung — zuerst streichbar (nicht umgesetzt, Stand 17.12.)

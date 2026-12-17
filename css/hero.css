@@ -250,6 +250,12 @@
   translate: 0 -50%;
 }
 
+/* Die Schrift richtet sich hier auch nach der Fensterhöhe: In niedrigen Fenstern
+   (z. B. 1440 × 600) rutscht „Über mich“ sonst unter den Seitenkopf */
+.stage.is-staged .about__text {
+  font-size: clamp(1.25rem, min(2.4vw, 4.3svh), 2.25rem);
+}
+
 /* --- Kleine Bildschirme: Text oben, Portrait unten --- */
 @media (max-width: 56em) {
   .hero {

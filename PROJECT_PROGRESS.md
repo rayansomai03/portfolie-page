@@ -8,10 +8,23 @@
 
 ## Abgeschlossene Funktionen
 
+**17.12.2026 — Texte und Doku für die Abgabe**
+- „Über mich" und die KI-Karte neu: Claude hat Rayan Fragen gestellt (was ihn reizt,
+  was Besucher über ihn wissen sollen, Ziel nach dem Bachelor, Ton, Nutzung und
+  Haltung zu KI), daraus drei Entwürfe schreiben, bewerten und auf Fakten und Sprache
+  prüfen lassen; Rayan hat je eine von zwei Fassungen gewählt. Die ENTWURF-Markierungen
+  sind entfernt
+- Der neue Über-mich-Text ist länger; in niedrigen Fenstern (z. B. 1440 × 600) rutschte
+  „Über mich" unter den Seitenkopf. Auf der Bühne richtet sich die Schrift jetzt auch
+  nach der Fensterhöhe (`min(2.4vw, 4.3svh)`)
+- README, ROADMAP und dieser Bericht auf den Stand vom 17.12. gebracht und gegen Code
+  und Git-History geprüft
+
 **14.12.2026 — Feinschliff nach Rückmeldungen von Rayan**
 - Portrait: Hintergrund über den Haaren um rund 9 % der Bildhöhe verlängert (lokal
-  aus dem Originalfoto erzeugt; im 1200-px-Bild 150 px, neu 1200 × 1650), damit die Ausblendung oben die Haare nicht mehr aufhellt;
-  Breite wieder auf höchstens 736 px begrenzt
+  aus dem Originalfoto erzeugt; im 1200-px-Bild 150 px, neu 1200 × 1650), damit die
+  Ausblendung oben die Haare nicht mehr aufhellt; Breite wieder auf höchstens 736 px
+  begrenzt
 - Rollende Wörter „Systeme, Daten, KI" laufen in Dauerschleife; ein Pause-Knopf
   neben „Neugierig auf" hält sie an (WCAG 2.2.2) und springt dabei auf ein ganzes Wort
 - Techstack: Titel höher gesetzt, die Kugeln berühren nur noch seinen unteren Rand
@@ -60,8 +73,8 @@ https://rayansomai03.github.io/portfolie-page/.
 
 ## In Bearbeitung
 
-- „Über mich" und KI-Karte: Rayan schreibt die Texte in eigenen Worten
-  (im Code als ENTWURF markiert)
+- Keine offenen Arbeiten am Code. Vor der Abgabe fehlt nur der Test auf dem eigenen
+  Handy (siehe „Nächster Schritt")
 
 ## Verifizierte Inhaltsdaten
 
@@ -178,6 +191,7 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 | 2026-12-14 | Name beim Weiterscrollen nur per `opacity` ausblenden, den Knopf per `visibility` | Die h1 bleibt für Screenreader erreichbar, der versteckte Knopf fällt aus der Tab-Reihenfolge |
 | 2026-12-17 | D3-Landkarte und KI-Assistent endgültig gestrichen | Bestätigt von Rayan; ersetzt durch die Three.js-Kugeln und die KI-Karte |
 | 2026-12-17 | Branch mit den Projektunterlagen gelöscht | Er enthielt Namen Dritter und interne URLs |
+| 2026-12-17 | Texte für „Über mich" und die KI-Karte aus Rayans Antworten formuliert | Rayan wollte sie möglichst persönlich; seine Antworten bestimmen den Inhalt, Fakten- und Sprachprüfung verhindern Erfundenes |
 
 ## Durchgeführte Tests
 
@@ -246,9 +260,17 @@ bestätigten Fehler sind behoben (siehe oben).
 | Techstack | Three.js-Canvas wird geladen |
 | Konsole | Keine Fehler |
 
+**17.12.2026 — Neue Texte (lokal, Chromium)**
+
+| Fall | Ergebnis |
+|---|---|
+| „Über mich" auf der Bühne bei 15 Fenstergrössen von 900 × 560 bis 2400 × 1180 | Überschrift unter dem Seitenkopf sichtbar, Text endet im Fenster; Schrift bei 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080 und 2400 × 1180 so gross wie vorher |
+| 375 × 812 | Keine horizontale Scrollbar, KI-Karte ohne Überlauf |
+| Konsole | Keine Fehler |
+
 ## Nächster Schritt bis zur Abgabe (18.12.2026)
 
-1. Rayan schreibt „Über mich" und die KI-Karte in eigenen Worten und entfernt die
-   ENTWURF-Markierungen
-2. Kurzer Test auf dem eigenen Handy (Safari, auch mit „Bewegung reduzieren")
-3. Abgabe: Link prüfen und einreichen, am Abgabetag keine Änderungen mehr
+1. Kurzer Test auf dem eigenen Handy (Safari, auch mit „Bewegung reduzieren")
+2. Abgabe in Moodle (Aufgabe „Abgabe Portfolioseite", fällig Fr 18.12.2026, 23:59):
+   Link zum Repository und Link zur Seite einreichen. Laut Aufgabe sind nach der
+   Abgabe keine weiteren Commits im Repository erlaubt

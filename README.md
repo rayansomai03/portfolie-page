@@ -124,8 +124,10 @@ Der Einsatz wird offen dokumentiert statt verborgen:
   Platzhalter-`readme.md`, über die GitHub-Oberfläche angelegt): Die KI war an
   allen Code-, CSS- und JSON-Änderungen beteiligt.
 - Komplexe Teile wie die Three.js-Kugeln mit eigener Physik und die GSAP-Pins sind
-  mit ausführlicher Erklärung entstanden. Die Texte für „Über mich" und die KI-Karte
-  sind Entwürfe, die ich in eigenen Worten neu schreibe.
+  mit ausführlicher Erklärung entstanden.
+- Die Texte für „Über mich" und die KI-Karte beruhen auf meinen Antworten auf Fragen
+  der KI (was mich reizt, wie ich arbeite, Sprachen, Ziele, Haltung zu KI). Formuliert
+  hat sie die KI; ich habe je eine von zwei Fassungen gewählt und freigegeben.
 - Alle **inhaltlichen** Angaben stammen aus meinem Lebenslauf und meinen echten
   Projekten. Es werden keine Technologien, Projekte oder Erfahrungen erfunden.
 - Technische Entscheidungen und ihre Begründungen sind in
