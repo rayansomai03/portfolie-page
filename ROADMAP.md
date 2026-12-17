@@ -27,23 +27,25 @@ Konsequenzen:
 
 | # | Kriterium | Punkte | Wie die Seite das adressiert |
 |---|---|---|---|
-| 1 | **Erreichbarkeit** auf GitHub Pages | **K.-o.** | Neuer Stand ab 13.12. live, danach durchgehend erreichbar |
+| 1 | **Erreichbarkeit** auf GitHub Pages | **K.-o.** | Neuer Stand seit 12.12. live, danach durchgehend erreichbar |
 | 2 | Responsivität | 15 | Eigene Layouts für Handy, Tablet und Desktop; getestet von 320 bis 1440 px; keine horizontale Scrollbar |
-| 3 | Codequalität & Komplexität | 20 | ES-Module, Inhalte aus JSON, GSAP ScrollTrigger (Pins, Scrub), Three.js mit eigener Physik, geplant: GitHub-API mit Cache |
-| 4 | Commit-History | 10 | Ab 12.12. täglich nachvollziehbare Commits, aufgeteilt nach Themen |
+| 3 | Codequalität & Komplexität | 20 | ES-Module, Inhalte aus JSON, GSAP ScrollTrigger (Pins, Scrub), Three.js mit eigener Physik; die geplante GitHub-API mit Cache ist nicht umgesetzt |
+| 4 | Commit-History | 10 | Ab 12.12. nachvollziehbare Commits, aufgeteilt nach Themen |
 | 5 | Gestaltung & Funktionalität | 15 | Durchgängiges Designsystem (Tokens, zwei Schriften, ein Akzent), klare Navigation, Animationen mit Ersatz bei reduzierter Bewegung |
 | | **Total** | **60** | |
 
 Für die vollen 20 Punkte bei Kriterium 3 nennt die Bewertung explizit:
 *„Komplexe API-Integrationen: Datenkombination", „Effiziente Datenverarbeitung: Caching,
 Pagination", „Komplexe Third-Party-Integrationen: z. B. D3.js für Diagramme"*.
-Three.js erfüllt den dritten Punkt. Für die ersten beiden fehlt noch eine echte
-API-Anbindung, darum ist sie für Montag eingeplant.
+Three.js erfüllt den dritten Punkt. Für die ersten beiden fehlt eine echte
+API-Anbindung; sie war für Montag, 14.12., eingeplant und ist Stand 17.12. nicht
+umgesetzt (siehe [`PROJECT_PROGRESS.md`](./PROJECT_PROGRESS.md)).
 
 Für die vollen 10 Punkte bei Kriterium 4 gilt: *„Gleichmässig über die gesamte
 Projektdauer verteilt"*. Zwischen Ende September und Dezember gibt es keine
-Commits; das lässt sich ehrlich nicht mehr ändern. Ab jetzt wird täglich in
-kleinen, thematischen Schritten committet. Commits werden nicht zurückdatiert.
+Commits; das lässt sich ehrlich nicht mehr ändern. Seit dem 12.12. wird in kleinen,
+thematischen Schritten committet (Commits am 12., 14. und 17.12.). Commits werden
+nicht zurückdatiert.
 
 ## Projektvision (Stand 12.12.2026)
 
@@ -82,25 +84,25 @@ eigenen Worten neu geschrieben hat.
 | Animation | GSAP + ScrollTrigger (CDN) | Pins und an das Scrollen gekoppelte Animationen |
 | 3D | Three.js 0.170 (CDN, Import-Map), erst bei Bedarf geladen | Techstack-Kugeln; Third-Party-Integration im Sinne von Kriterium 3 |
 | Daten | Statische JSON-Dateien unter `data/` | Neue Projekte und Technologien ohne Codeänderung |
-| GitHub-Repos (geplant) | Abruf im Browser, Cache in `localStorage` mit Ablaufzeit, statische Ersatzdatei | API-Limit 60 Anfragen/h pro IP; die Seite darf nie leer bleiben |
+| GitHub-Repos (geplant, nicht umgesetzt) | Abruf im Browser, Cache in `localStorage` mit Ablaufzeit, statische Ersatzdatei (ersetzt am 12.12. den Plan vom 22.09., die Daten per GitHub Action zur Build-Zeit zu cachen) | API-Limit 60 Anfragen/h pro IP; die Seite darf nie leer bleiben |
 | Fallbacks | Ohne GSAP, ohne WebGL oder bei reduzierter Bewegung bleibt alles lesbar | Barrierefreiheit und Robustheit |
 
 ### Risiken
 
 | Risiko | Schweregrad | Gegenmassnahme |
 |---|---|---|
-| Neuer Stand nicht rechtzeitig auf Pages | **Hoch** (K.-o.) | Merge nach `main` am 13.12., nicht am Abgabetag |
-| Commit-History mit grosser Lücke | Mittel | Ab jetzt täglich committen; Lücke offen dokumentieren statt verstecken |
-| Öffentlicher Branch mit Daten Dritter (`claude/funny-fermi-855lvn`) | **Hoch** (Datenschutz) | Rayan entscheidet über das Löschen; Datei nie nach `main` |
-| GitHub-API-Limit (60/h/IP) | Mittel | Cache in `localStorage`, Ersatzdatei im Repo |
-| Safari/iOS: Masken, `svh`, WebGL | Mittel | Test auf echtem iPhone am 15.12. |
+| Neuer Stand nicht rechtzeitig auf Pages | Erledigt | Seit dem 12.12. auf `main` und live auf GitHub Pages |
+| Commit-History mit grosser Lücke | Mittel | Thematische Commits seit 12.12. (am 12., 14. und 17.12.), nicht täglich; Lücke offen dokumentiert statt versteckt |
+| Öffentlicher Branch mit Daten Dritter | Erledigt | Am 17.12. gelöscht; die Datei war nie auf `main` |
+| GitHub-API-Limit (60/h/IP) | Entfällt | GitHub-API nicht umgesetzt (Stand 17.12.); geplant waren ein Cache in `localStorage` und eine Ersatzdatei im Repo |
+| Safari/iOS: Masken, `svh`, WebGL | Mittel | Test auf echtem iPhone war für den 15.12. geplant und steht noch aus (Stand 17.12.) |
 | Zeitdruck durch Studium | Mittel | Feature-Freeze am 16.12., Prioritätenliste unten |
 
 ## Plan bis zur Abgabe (12.–18.12.2026)
 
 | Tag | Wer | Ziel |
 |---|---|---|
-| **Sa 12.12.** | Claude mit Rayan | Neugestaltung fertig und geprüft (QA mit vier Prüfern, alle bestätigten Befunde behoben). Arbeit in thematische Commits aufteilen |
+| **Sa 12.12.** | Claude mit Rayan | Neugestaltung fertig und geprüft (QA mit vier Prüfern, alle bestätigten Befunde im Code behoben). Arbeit in thematische Commits aufteilen |
 | **So 13.12.** | Rayan | Commits pushen und nach `main` mergen → **neuer Stand live auf Pages**. „Über mich" und die KI-Karte in eigenen Worten schreiben, Projekte prüfen oder ergänzen, selbst committen |
 | **Mo 14.12.** | Rayan mit Claude | GitHub-API: öffentliche Repos abrufen, mit `data/projects.json` verbinden, Cache in `localStorage`, Lade- und Fehlerzustand |
 | **Di 15.12.** | Rayan | Test auf echten Geräten (iPhone/Safari, Android), Lighthouse, Fehler beheben |
@@ -108,17 +110,24 @@ eigenen Worten neu geschrieben hat.
 | **Do 17.12.** | Rayan | Dokumentation fertig (README, PROGRESS, KI-Einsatz), Endkontrolle auf der Pages-URL |
 | **Fr 18.12.** | Rayan | **Abgabe.** Nur noch Link prüfen und einreichen, keine Änderungen mehr |
 
-Jeder Tag endet mit mindestens einem Commit. Einfache Teile (Texte, JSON-Einträge,
-CSS-Feinschliff) schreibt Rayan selbst; Commits mit Claude-Beteiligung tragen eine
-`Co-Authored-By`-Zeile.
+**Stand 17.12.:** Der neue Stand ist seit dem 12.12. live; Commits gab es am 12.,
+14. und 17.12. Nicht umgesetzt sind die GitHub-API (14.12.), die Lighthouse-Messung
+(15.12.) und die automatischen Tests (16.12.); der Test auf echten Geräten (15.12.)
+steht noch aus.
+
+Geplant war mindestens ein Commit pro Tag; tatsächlich gab es Commits am 12., 14.
+und 17.12. (siehe Stand oben). Geplant war auch, dass Rayan einfache Teile (Texte,
+JSON-Einträge, CSS-Feinschliff) selbst schreibt und committet. Bisher war Claude an
+allen Commits seit dem 12.12. beteiligt; sie tragen deshalb eine
+`Co-Authored-By`-Zeile. „Über mich" und die KI-Karte schreibt Rayan selbst neu.
 
 ## Priorisierung bei Zeitdruck
 
 1. **Öffentlich erreichbare Seite im neuen Stand** — K.-o.-Kriterium, hat immer Vorrang
 2. Eigene Texte für „Über mich" und die KI-Karte — es darf nichts als ENTWURF bleiben
 3. Responsivität und saubere Codestruktur — 35 der 60 Punkte
-4. GitHub-API mit Cache — der fehlende Baustein für Kriterium 3
-5. Tests und Lighthouse-Optimierung — zuerst streichbar
+4. GitHub-API mit Cache — der fehlende Baustein für Kriterium 3 (nicht umgesetzt, Stand 17.12.)
+5. Tests und Lighthouse-Optimierung — zuerst streichbar (nicht umgesetzt, Stand 17.12.)
 
 ## Gestrichen
 
@@ -127,4 +136,4 @@ CSS-Feinschliff) schreibt Rayan selbst; Commits mit Claude-Beteiligung tragen ei
   KI kommt inhaltlich in „Was ich mache" vor
 - **Mehrsprachigkeit Deutsch/Französisch** — nach der Abgabe denkbar
 
-Die Streichung von Landkarte und KI-Assistent bestätigt Rayan noch.
+Rayan hat die Streichung von Landkarte und KI-Assistent am 17.12.2026 bestätigt.

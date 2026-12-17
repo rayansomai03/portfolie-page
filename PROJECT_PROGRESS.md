@@ -3,16 +3,28 @@
 > Diese Datei dokumentiert den **tatsächlichen** Entwicklungsstand.
 > Der geplante Verlauf steht in [`ROADMAP.md`](./ROADMAP.md).
 
-**Letzte Aktualisierung:** 12. Dezember 2026
+**Letzte Aktualisierung:** 17. Dezember 2026
 **Abgabe:** Freitag, 18. Dezember 2026 (verschoben vom 11.12., Angabe von Rayan)
 
 ## Abgeschlossene Funktionen
 
+**14.12.2026 — Feinschliff nach Rückmeldungen von Rayan**
+- Portrait: Hintergrund über den Haaren um rund 9 % der Bildhöhe verlängert (lokal
+  aus dem Originalfoto erzeugt; im 1200-px-Bild 150 px, neu 1200 × 1650), damit die Ausblendung oben die Haare nicht mehr aufhellt;
+  Breite wieder auf höchstens 736 px begrenzt
+- Rollende Wörter „Systeme, Daten, KI" laufen in Dauerschleife; ein Pause-Knopf
+  neben „Neugierig auf" hält sie an (WCAG 2.2.2) und springt dabei auf ein ganzes Wort
+- Techstack: Titel höher gesetzt, die Kugeln berühren nur noch seinen unteren Rand
+- Nach einer unabhängigen Code-Prüfung behoben: Das unsichtbare „Über mich" fing
+  Klicks auf den Pause-Knopf ab; beim Weiterscrollen verschwand der Name (h1) für
+  Screenreader; Anhalten mitten im Wortwechsel zeigte zwei halbe Wörter
+- Ein Pages-Build scheiterte an einer Störung der GitHub-API (HTTP 503); ein leerer
+  Commit hat den Build neu gestartet
+
 **12.12.2026 — Neugestaltung im Aufbau von moncy.dev**
 - Helles Design: Hintergrund Fast-Weiss, Akzent Kobaltblau (vom Blau der
   Hemdknöpfe im Portrait abgeleitet), Schriften Clash Display und Geist
-- Hero mit Rayans Portrait (WebP, 720 und 1200 px, Hintergrund über den Haaren
-  verlängert, damit die Ausblendung oben die Haare nicht aufhellt) statt einer 3D-Figur, ohne
+- Hero mit Rayans Portrait (WebP, 720 und 1200 px) statt einer 3D-Figur, ohne
   Mausverfolgung; rollende Schwerpunkte „Systeme, Daten, KI"
 - Bühne Hero → „Über mich": auf grossen Bildschirmen gepinnt, das Foto rückt zur Seite
 - „Was ich mache" mit den Karten Analysieren und KI
@@ -21,9 +33,14 @@
 - Techstack mit 3D-Kugeln (Three.js, eigene 2,5D-Physik, Logos von Simple Icons
   unter CC0, SQL-Symbol selbst gezeichnet); Python, SQL, R, HTML, CSS, JavaScript
 - Logo: Rayans RS-Wortmarke (Vorlage von Rayan, 12.12.) als SVG nachgebaut, deckt
-  sich zu 99,9 % mit der Vorlage (`assets/logo.svg`, 944 Byte); Favicon mit weissem R
+  sich zu 99,9 % mit der Vorlage (`assets/logo.svg`, 945 Byte); Favicon mit weissem R
   im Dark Mode, App-Icon 180 px für iPhone/Android
 - Kontakt, README neu
+- Abends: Name und Schwerpunkte stehen in gleichem Abstand links und rechts vom
+  Foto; ab etwa 1100 px Breite wächst die Grundschrift mit (höchstens 22,4 px);
+  die Zentrierung des Fotos läuft in der Animation als Prozentwert (`xPercent`):
+  Es startet bei jeder Fenstergrösse mittig und rückt um die vollen 24 % der
+  Fensterbreite zur Seite
 - Der Lebensreise-Scroll-Film vom Oktober wurde dafür entfernt. Er war nie
   committet; gesichert als ZIP ausserhalb des Repos
 
@@ -38,11 +55,11 @@
 - Barrierefreiheit von Beginn an: Skip-Link, sichtbarer Fokusrahmen,
   `prefers-reduced-motion`
 
-**Noch offen in Woche 1:** GitHub Pages aktivieren (muss Rayan im Repository tun).
+GitHub Pages wurde noch im September aktiviert; die Seite läuft unter
+https://rayansomai03.github.io/portfolie-page/.
 
 ## In Bearbeitung
 
-- Neuen Stand committen und über `main` auf GitHub Pages veröffentlichen
 - „Über mich" und KI-Karte: Rayan schreibt die Texte in eigenen Worten
   (im Code als ENTWURF markiert)
 
@@ -98,21 +115,20 @@ Telefonnummer und Wohnadresse aus dem Lebenslauf werden **nicht** veröffentlich
 | Cybersecurity-CTF | Cybersecurity, FS 2026 | dito; zehn gelöste Schwachstellenkategorien |
 | MedFlow AI (nur in der KI-Karte erwähnt, ohne Namen) | Prozessmanagement, HS 2025 | dito; Praxis bleibt anonym |
 
-`data/inhalte.md` liegt nur auf dem öffentlichen Branch `claude/funny-fermi-855lvn`
-und enthält Namen Dritter und interne URLs. Die Datei darf nicht nach `main`.
+Die Projektunterlagen (`data/inhalte.md`) enthalten Namen Dritter und interne URLs
+und gehören deshalb nicht ins Repo. Der Branch, auf dem sie lagen, wurde am
+17.12.2026 gelöscht; die Datei liegt nur noch in einer lokalen Sicherung. Auf
+`main` war sie nie.
 
 ## Offene Fragen an Rayan
 
-1. **Gestrichene Funktionen bestätigen** — D3-Landkarte und KI-Assistent fallen
-   weg (siehe ROADMAP). Einverstanden?
-2. **Öffentlicher Branch `claude/funny-fermi-855lvn`** — enthält Namen Dritter,
-   interne BFH-URLs und den Namen einer Arztpraxis. Löschen?
-3. **Bärnway** — war der Proof of Concept im Jupyter Notebook in Python? Erst dann
+1. **Bärnway** — war der Proof of Concept im Jupyter Notebook in Python? Erst dann
    „Python" bei den Werkzeugen ergänzen. Existiert das Notebook noch?
-4. **Weitere Projekte** — welche sollen zusätzlich auf die Seite?
+2. **Weitere Projekte** — welche sollen zusätzlich auf die Seite?
 
 Erledigt: Die gelösten CTF-Kategorien sind bekannt, ein hochauflösendes Portrait
-liegt vor.
+liegt vor. Am 17.12. hat Rayan die Streichung von D3-Landkarte und KI-Assistent
+bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 
 ## Bekannte Fehler
 
@@ -123,6 +139,15 @@ liegt vor.
 - Die rollenden Wörter laufen auf Rayans Wunsch (12.12.) in Dauerschleife wie auf
   moncy.dev. Damit das WCAG 2.2.2 erfüllt, hängt ein kleiner Pause-Knopf an
   „Neugierig auf“.
+
+## Nicht umgesetzt (Stand 17.12.2026)
+
+- **GitHub-Anbindung mit Cache** (geplant für den 14.12.): Auf dem GitHub-Konto
+  ist bisher nur dieses Portfolio öffentlich, ein Abruf der Repos hätte also kaum
+  Daten zum Kombinieren geliefert. Die Bewertungspunkte für API-Integration und
+  Caching sind damit offen.
+- **Automatische Tests** für die Datenlogik (geplant für den 16.12.)
+- **Lighthouse-Messung** (geplant für den 15.12.)
 
 ## Wichtige technische Entscheidungen
 
@@ -145,7 +170,14 @@ liegt vor.
 | 2026-12-12 | Three.js erst laden, wenn der Techstack in Sicht kommt | Die Seite startet schneller; ohne WebGL erscheint eine Logo-Liste |
 | 2026-12-12 | Kein CSS `scroll-behavior: smooth`, weiches Scrollen per JS | Das CSS verfälscht die Messungen von ScrollTrigger und verschob die Pins |
 | 2026-12-12 | Projekte standardmässig untereinander, seitwärts nur mit aktivem Pin | Ohne GSAP oder bei reduzierter Bewegung bleiben alle Karten erreichbar |
+| 2026-12-12 | GitHub-Daten neu geplant: Abruf im Browser mit Cache in `localStorage` und Ersatzdatei im Repo, statt GitHub Action | Kein Build-Schritt nötig (siehe ROADMAP, Technische Architektur); nicht umgesetzt, siehe „Nicht umgesetzt" |
 | 2026-12-12 | Feste Teilschritte in der Kugel-Physik | Sonst schlief die Render-Schleife nie ein und lief dauerhaft mit 60 fps |
+| 2026-12-12 | Portrait in der GSAP-Animation per `xPercent` zentrieren; das CSS-`translate` bleibt nur für den Zustand ohne Animation | GSAP rechnet einen CSS-Versatz beim ersten Animieren in feste Pixel um; das Foto rückte danach falsch zur Seite |
+| 2026-12-14 | Hintergrund des Portraits lokal verlängert, ohne externen Bilddienst | Das Foto wird nicht an fremde Dienste hochgeladen |
+| 2026-12-14 | Wörter in Dauerschleife mit Pause-Knopf | Wunsch von Rayan; WCAG 2.2.2 verlangt, dass Bewegung über fünf Sekunden angehalten werden kann |
+| 2026-12-14 | Name beim Weiterscrollen nur per `opacity` ausblenden, den Knopf per `visibility` | Die h1 bleibt für Screenreader erreichbar, der versteckte Knopf fällt aus der Tab-Reihenfolge |
+| 2026-12-17 | D3-Landkarte und KI-Assistent endgültig gestrichen | Bestätigt von Rayan; ersetzt durch die Three.js-Kugeln und die KI-Karte |
+| 2026-12-17 | Branch mit den Projektunterlagen gelöscht | Er enthielt Namen Dritter und interne URLs |
 
 ## Durchgeführte Tests
 
@@ -188,10 +220,35 @@ Nachkontrolle im Browser (Chromium):
 | Techstack-Schleife | Schläft nach Ruhe ein, wacht bei Mausbewegung auf |
 | Konsole | Keine Fehler |
 
-## Nächster geplanter Entwicklungsschritt
+**14.12.2026 — Nachkontrolle nach dem Feinschliff (Chromium)**
 
-Siehe den Tagesplan bis zur Abgabe in [`ROADMAP.md`](./ROADMAP.md). Als Nächstes:
+| Fall | Ergebnis |
+|---|---|
+| Portrait bei 2400 × 1180 | 736 px breit, Abstand Text–Foto links und rechts je 67 px, Haare ohne Aufhellung |
+| Wortschleife | Läuft endlos, Übergang von „KI" zurück zu „Systeme" ohne Sprung |
+| Pause-Knopf | Echter Mausklick hält an und setzt fort; Anhalten mitten im Wechsel springt auf ein ganzes Wort; `aria-pressed` wechselt |
+| Ende der Bühne (1000 × 700) | h1 bleibt für Screenreader erreichbar, Knopf versteckt, Text in „Über mich" anklickbar |
+| 375 × 812 und 320 × 640 | Keine horizontale Scrollbar, Knopf 24 px, Foto unter dem Text |
+| Techstack-Titel bei 375, 1280, 1440 und 2400 px | Titel vollständig lesbar, Kugeln direkt darunter |
+| Konsole | Keine Fehler |
 
-1. Neuen Stand in thematischen Commits sichern, nach `main` mergen, Pages prüfen
-2. „Über mich" und die KI-Karte in eigenen Worten schreiben
-3. GitHub-API mit Cache (Montag, 14.12.)
+Die Änderungen vom 14.12. haben vorher unabhängige Prüfer durchgesehen
+(Lebenszyklus der GSAP-Animationen, Barrierefreiheit, Layout); die drei
+bestätigten Fehler sind behoben (siehe oben).
+
+**17.12.2026 — Endkontrolle auf der Pages-URL**
+
+| Fall | Ergebnis |
+|---|---|
+| Alle 30 Dateien der Seite (HTML, CSS, JS, JSON, Bilder und Icons) | HTTP 200 |
+| 320 × 640, 768 × 1024, 1440 × 900 | Keine horizontale Scrollbar |
+| Werdegang und Projekte | Laden aus JSON, alle drei Projekte sichtbar, keine Fehlermeldung |
+| Techstack | Three.js-Canvas wird geladen |
+| Konsole | Keine Fehler |
+
+## Nächster Schritt bis zur Abgabe (18.12.2026)
+
+1. Rayan schreibt „Über mich" und die KI-Karte in eigenen Worten und entfernt die
+   ENTWURF-Markierungen
+2. Kurzer Test auf dem eigenen Handy (Safari, auch mit „Bewegung reduzieren")
+3. Abgabe: Link prüfen und einreichen, am Abgabetag keine Änderungen mehr

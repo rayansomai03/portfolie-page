@@ -11,7 +11,7 @@ Eine einseitige Portfolio-Website mit diesen Abschnitten:
 
 | Abschnitt | Inhalt | Technik |
 |---|---|---|
-| **Hero & Über mich** | Portrait, Name, rollende Schwerpunkte; beim Scrollen rückt das Foto zur Seite und „Über mich" erscheint | GSAP ScrollTrigger (Pin + Scrub) |
+| **Hero & Über mich** | Portrait, Name, rollende Schwerpunkte; auf grossen Bildschirmen rückt das Foto beim Scrollen zur Seite und „Über mich" erscheint daneben | GSAP ScrollTrigger (Pin + Scrub) |
 | **Was ich mache** | Analysieren und KI als zwei Schwerpunkte | HTML/CSS |
 | **Werdegang** | La Neuveville → Biel → BFH Bern, mit einer Linie, die sich beim Scrollen füllt | `data/career.json`, ScrollTrigger |
 | **Projekte** | Projektkarten, die auf grossen Bildschirmen seitwärts fahren | `data/projects.json`, ScrollTrigger |
@@ -35,38 +35,45 @@ bewertet Frameworks neutral. Vanilla JS hält den Code nachvollziehbar.
 
 ### Barrierefreiheit und Robustheit
 
-- Ohne GSAP (z. B. wenn das CDN ausfällt) bleibt die Seite vollständig lesbar, nur ohne Animation.
+- Ohne GSAP (z. B. wenn das CDN ausfällt) bleibt die Seite lesbar, nur ohne Animation; im Hero
+  steht dann nur das erste Wort „Systeme", alle drei stehen im Text für Screenreader.
 - Ohne JavaScript bleiben Hero, Über mich, Techstack-Liste und Kontakt lesbar; der
   Werdegang erscheint als Kurzfassung, die Projektkarten brauchen JavaScript.
 - `prefers-reduced-motion` schaltet Pins, Scroll-Animationen und die Kugel-Simulation ab;
   die Projekte stehen dann untereinander, die Kugeln als Standbild.
+- Die rollenden Wörter im Hero lassen sich mit einem Knopf anhalten (WCAG 2.2.2);
+  bei reduzierter Bewegung stehen alle drei still als Aufzählung da („Systeme, Daten, KI").
 - Inhalte aus den JSON-Dateien werden per `textContent` eingesetzt, nie als HTML (kein XSS).
-- Fällt eine JSON-Datei aus, zeigt der betroffene Abschnitt eine Meldung statt einer leeren Fläche.
+- Fällt `career.json` oder `projects.json` aus, zeigt der betroffene Abschnitt eine Meldung statt
+  einer leeren Fläche; fällt `techstack.json` aus, bleibt die feste Technologie-Liste aus dem HTML stehen.
 
 ## Projektstruktur
 
 ```
 portfolie-page/
-├── index.html              Einstiegsseite
+├── index.html                 Einstiegsseite
 ├── css/
-│   ├── main.css            Design-Tokens, Basis, Kopfzeile, Kontakt
-│   ├── hero.css            Hero und „Über mich"
-│   ├── sections.css        Was ich mache, Werdegang, Projekte
-│   └── techstack.css       Techstack-Kugeln
+│   ├── main.css               Design-Tokens, Basis, Kopfzeile, Kontakt
+│   ├── hero.css               Hero und „Über mich"
+│   ├── sections.css           Was ich mache, Werdegang, Projekte
+│   └── techstack.css          Techstack-Kugeln
 ├── js/
-│   ├── main.js             Einstiegspunkt: Daten laden, Abschnitte starten
-│   ├── data.js             Helfer: JSON laden, Elemente sicher erzeugen
-│   ├── stage.js            Hero-Animation und Übergang zu „Über mich"
-│   ├── career.js           Werdegang
-│   ├── projects.js         Projektkarten und Seitwärts-Scrollen
-│   └── techstack.js        3D-Kugeln (Three.js)
+│   ├── main.js                Einstiegspunkt: Daten laden, Abschnitte starten
+│   ├── data.js                Helfer: JSON laden, Elemente sicher erzeugen
+│   ├── stage.js               Hero-Animation und Übergang zu „Über mich"
+│   ├── career.js              Werdegang
+│   ├── projects.js            Projektkarten und Seitwärts-Scrollen
+│   ├── techstack.js           Liste aus JSON, lädt die 3D-Szene erst bei Bedarf
+│   ├── techstack-scene.js     Three.js: Licht, Kamera, Zeiger, Render-Schleife
+│   ├── techstack-physics.js   Eigene 2,5D-Physik für den Kugelhaufen
+│   └── techstack-textures.js  Logo-Texturen für die Kugeln (Canvas)
 ├── data/
-│   ├── career.json         Stationen des Werdegangs
-│   ├── projects.json       Projekte
-│   └── techstack.json      Technologien
-├── assets/                 Bilder, Icons, Favicon
-├── ROADMAP.md              Geplanter Verlauf, Architektur, Risiken
-└── PROJECT_PROGRESS.md     Tatsächlicher Stand, Entscheidungen, offene Punkte
+│   ├── career.json            Stationen des Werdegangs
+│   ├── projects.json          Projekte
+│   └── techstack.json         Technologien
+├── assets/                    Bilder, Icons, Favicon
+├── ROADMAP.md                 Geplanter Verlauf, Architektur, Risiken
+└── PROJECT_PROGRESS.md        Tatsächlicher Stand, Entscheidungen, offene Punkte
 ```
 
 ## Inhalte pflegen
@@ -98,8 +105,9 @@ npx http-server .
 ```
 
 Alternativ die Erweiterung *Live Server* in Visual Studio Code verwenden.
-Ein direktes Öffnen der Datei über `file://` funktioniert für die Startseite,
-scheitert aber später am Laden der JSON-Daten.
+Ein direktes Öffnen über `file://` funktioniert nicht: Der Browser blockiert dort die
+JavaScript-Module (CORS). Hero, Über mich und Kontakt sind sichtbar, Werdegang und
+Projekte bleiben aber leer, und es läuft keine Animation.
 
 ## Dokumentation
 
@@ -112,10 +120,12 @@ Dieses Projekt entsteht mit Unterstützung von Claude Code als Programmiermentor
 Der Einsatz wird offen dokumentiert statt verborgen:
 
 - Commits, an denen die KI beteiligt war, tragen eine `Co-Authored-By`-Zeile.
-  Commits ohne diese Zeile stammen ausschliesslich von mir.
-- Komplexe Teile wie die Three.js-Kugeln mit eigener Physik und die GSAP-Pins
-  entstehen mit Unterstützung und ausführlicher Erklärung; einfachere Teile
-  schreibe ich selbst.
+  Bis zum 17.12.2026 trifft das auf alle Commits zu ausser dem ersten (die
+  Platzhalter-`readme.md`, über die GitHub-Oberfläche angelegt): Die KI war an
+  allen Code-, CSS- und JSON-Änderungen beteiligt.
+- Komplexe Teile wie die Three.js-Kugeln mit eigener Physik und die GSAP-Pins sind
+  mit ausführlicher Erklärung entstanden. Die Texte für „Über mich" und die KI-Karte
+  sind Entwürfe, die ich in eigenen Worten neu schreibe.
 - Alle **inhaltlichen** Angaben stammen aus meinem Lebenslauf und meinen echten
   Projekten. Es werden keine Technologien, Projekte oder Erfahrungen erfunden.
 - Technische Entscheidungen und ihre Begründungen sind in
