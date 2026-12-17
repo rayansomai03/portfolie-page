@@ -118,7 +118,8 @@ Projekte bleiben aber leer, und es läuft keine Animation.
 
 Dieses Projekt ist mit Claude Code entstanden: Code, Texte, Dokumentation und
 Prüfungen habe ich zusammen mit der KI erarbeitet, und sie hat mir die eingesetzten
-Techniken erklärt. Alle inhaltlichen Angaben stammen von mir; nichts ist erfunden.
+Techniken erklärt. Das gilt für alle Commits, auch für die ohne `Co-Authored-By`-Zeile.
+Alle inhaltlichen Angaben stammen von mir; nichts ist erfunden.
 
 ## Kontakt
 
