@@ -31,11 +31,11 @@
 - Ein Pages-Build scheiterte an einer Störung der GitHub-API (HTTP 503); ein leerer
   Commit hat den Build neu gestartet
 
-**12.12.2026 — Neugestaltung im Aufbau von moncy.dev**
+**12.12.2026 — Neugestaltung**
 - Helles Design: Hintergrund Fast-Weiss, Akzent Kobaltblau (vom Blau der
   Hemdknöpfe im Portrait abgeleitet), Schriften Clash Display und Geist
-- Hero mit Rayans Portrait (WebP, 720 und 1200 px) statt einer 3D-Figur, ohne
-  Mausverfolgung; rollende Schwerpunkte „Systeme, Daten, KI"
+- Hero mit Rayans Portrait (WebP, 720 und 1200 px); rollende Schwerpunkte
+  „Systeme, Daten, KI"
 - Bühne Hero → „Über mich": auf grossen Bildschirmen gepinnt, das Foto rückt zur Seite
 - „Was ich mache" mit den Karten Analysieren und KI
 - Werdegang aus `data/career.json` mit Scroll-Linie
@@ -146,9 +146,8 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 - Auf einem echten Gerät hat Rayan die Live-Seite am 17.12. mit seinem Handy
   durchgesehen, ohne Befund. Die Darstellung mit reduzierter Bewegung ist zusätzlich
   per Code-Analyse geprüft.
-- Die rollenden Wörter laufen auf Rayans Wunsch (12.12.) in Dauerschleife wie auf
-  moncy.dev. Damit das WCAG 2.2.2 erfüllt, hängt ein kleiner Pause-Knopf an
-  „Neugierig auf“.
+- Die rollenden Wörter laufen auf Rayans Wunsch (12.12.) in Dauerschleife. Damit
+  das WCAG 2.2.2 erfüllt, hängt ein kleiner Pause-Knopf an „Neugierig auf“.
 
 ## Nicht umgesetzt (Stand 17.12.2026)
 
@@ -172,9 +171,9 @@ bestätigt; der öffentliche Branch mit den Projektunterlagen ist gelöscht.
 | 2026-09-22 | Berufserfahrung wird nicht dargestellt | Entscheidung von Rayan; Fokus auf IT-Kompetenz |
 | 2026-09-22 | Woche 1 ohne JavaScript, Navigation rein mit CSS | Kein defektes Zwischenstadium; echtes Mobilmenü folgt geplant in Woche 2 |
 | 2026-09-22 | Platzhalter-Sektionen zeigen offen die geplante Woche | Ehrlicher als leere Bereiche und macht den Fortschritt für Besucher sichtbar |
-| 2026-12-12 | Neugestaltung nach dem Vorbild moncy.dev, hell statt dunkel | Wunsch von Rayan; das Foto hat einen weissen Hintergrund und läuft randlos in die Seite über |
-| 2026-12-12 | Akzent Kobaltblau statt Violett | Passt zum Blau der Hemdknöpfe; Kontrast auf Weiss für Text ausreichend |
-| 2026-12-12 | Three.js-Kugeln statt D3-Landkarte | Rayan wollte die Kugel-Animation von moncy.dev; erfüllt „Third-Party-Integration" |
+| 2026-12-12 | Neugestaltung in hellem Design | Wunsch von Rayan; das Foto hat einen weissen Hintergrund und läuft randlos in die Seite über |
+| 2026-12-12 | Akzentfarbe Kobaltblau | Passt zum Blau der Hemdknöpfe; Kontrast auf Weiss für Text ausreichend |
+| 2026-12-12 | Three.js-Kugeln statt D3-Landkarte | Rayan wollte eine interaktive Kugel-Animation; erfüllt „Third-Party-Integration" |
 | 2026-12-12 | Three.js erst laden, wenn der Techstack in Sicht kommt | Die Seite startet schneller; ohne WebGL erscheint eine Logo-Liste |
 | 2026-12-12 | Kein CSS `scroll-behavior: smooth`, weiches Scrollen per JS | Das CSS verfälscht die Messungen von ScrollTrigger und verschob die Pins |
 | 2026-12-12 | Projekte standardmässig untereinander, seitwärts nur mit aktivem Pin | Ohne GSAP oder bei reduzierter Bewegung bleiben alle Karten erreichbar |

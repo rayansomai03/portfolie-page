@@ -49,9 +49,7 @@ nicht zurückdatiert.
 
 ## Projektvision (Stand 12.12.2026)
 
-Eine einseitige Portfolio-Website, deren Aufbau sich an
-[moncy.dev](https://www.moncy.dev/) orientiert, aber hell gestaltet ist und
-Rayans eigenes Foto statt einer 3D-Figur zeigt:
+Eine einseitige, hell gestaltete Portfolio-Website mit Rayans eigenem Foto:
 
 1. **Hero und Über mich** — Portrait, Name, rollende Schwerpunkte; auf grossen
    Bildschirmen eine gepinnte Bühne, auf der das Foto zur Seite rückt

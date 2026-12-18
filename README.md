@@ -18,10 +18,6 @@ Eine einseitige Portfolio-Website mit diesen Abschnitten:
 | **Techstack** | Interaktive 3D-Kugeln mit den Technologien | `data/techstack.json`, Three.js |
 | **Kontakt** | E-Mail und Profile | HTML/CSS |
 
-Der Aufbau ist von [moncy.dev](https://www.moncy.dev/) (Moncy Yohannan) inspiriert,
-aber hell gestaltet und mit eigenem Foto statt 3D-Figur. Code und Texte sind nicht
-von dort übernommen.
-
 ## Technischer Stack
 
 - **HTML5, CSS3, JavaScript (ES-Module)**, ohne Framework und ohne Build-Schritt
